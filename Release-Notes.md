@@ -1,4 +1,4 @@
-Return to <a href="./Armachat-Redesign-and-Refactored-Code">Home</a>
+Return to [Home](./Home)
 
 ## 5 June 2022
 Includes the following changes from the <a href="https://github.com/bobricius/Armachat-circuitpython">bobricius/Armachat-circuitpython</a> repository changes on 7 March 2022.
