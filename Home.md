@@ -8,6 +8,7 @@ This wiki will hold the online versions of the Release Notes, User Manual, Devel
 ##### Table of Contents
 - [Home](./Home)
 - [Release Notes](./Release-Notes)
+- [Screens](./screens.html)
 - [User Manual](./User-Manual)
 - [Developer Guide](./Developer-Guide)
 - [Quick Start Guide](./Quick-Start-Guide)
