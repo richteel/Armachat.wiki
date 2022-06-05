@@ -1,2 +1,0 @@
-Return to [Home](./Home)
-
