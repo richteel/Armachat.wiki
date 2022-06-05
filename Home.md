@@ -10,6 +10,6 @@ This wiki will hold the online versions of the Release Notes, Hardware Build Ins
 - [Release Notes](./Release-Notes)
 - [Hardware Build Instructions](./Hardware-Build-Instructions)
 - Documentation
-	- [User Manual](./User-Manual)
-	- [Developer Guide](./Developer-Guide)
-	- [Quick Start Guide](./Quick-Start-Guide)
+	- User Manual
+	- Developer Guide
+	- Quick Start Guide
