@@ -8,9 +8,5 @@ This wiki will hold the online versions of the User Manual, Developer Guide, and
 ##### Table of Contents
 - <a href="./Home">Home</a>
 - <a href="./Release-Notes">Release Notes</a>
-
-[Home](./Home)  
-[Release Notes](./Release-Notes)  
-...snip...    
-<a name="headers"/>
-## Headers
+- [Home](./Home)  
+- [Release Notes](./Release-Notes)  
