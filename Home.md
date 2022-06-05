@@ -1,4 +1,4 @@
-#Welcome to the Armachat Redesign/Refactoring wiki!
+# Welcome to the Armachat Redesign/Refactoring wiki!
 
 If you are not familiar with Armachat or are looking for the official supported version of the Armachat software, head over to Peter Misenko's work at [bobricius/Armachat-circuitpython](https://github.com/bobricius/Armachat-circuitpython).
 
